@@ -22,4 +22,20 @@ Please note that this repo is not yet tested and may have bugs!
 4. Modify the code if using Falcons or other encoder types
 
 ### New Project
-1. 
+1. Load VScode and open the editor command line: `Ctrl+Shift+P`
+2. Search for "Create a new project" and press enter
+
+<img src="https://github.com/WindingMotor/KotlinForFRC/assets/60453194/9d6d09fd-4b7e-4a70-8134-5695ea8ee889" width="650" height=auto alt="part1">
+
+3. Choose the command base template: `Template > Java > CommandRobot`
+4. Select your project folder location, name, and team number.
+
+<img src="https://github.com/WindingMotor/KotlinForFRC/assets/60453194/d794b070-2fb8-4f02-b952-1e48e8aeca80" width="650" height=auto alt="part1">
+
+5. Open back up the editor command line: `Ctrl+Shift+P`
+6. Search for "Convert" and press enter on "Convert Java project to Kotlin"\
+This will start the Kotlin conversion progress.
+
+<img src="https://github.com/WindingMotor/KotlinForFRC/assets/60453194/903c9e02-15e1-4f91-8c45-49efced65968" width="650" height=auto alt="part1">
+
+
