@@ -1,2 +1,2 @@
-# Overview
+# Home
 Welcome to the Kotlin for FRC wiki page! This place will serve as a resource for documentation, snippets, and general help. __Note: This project is still a work in progress and not everything is completed!__
