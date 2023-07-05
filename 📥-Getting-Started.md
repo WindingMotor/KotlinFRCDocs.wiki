@@ -1,8 +1,8 @@
 
-# Download WPILIB
+# ⬇️ Download WPILIB
 To install WPILIB on your computer follow the guide on the official [WPILIB docs](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html)
 
-# Install Plugins
+# 📦 Install Plugins
 To use Koltin you will need to install these plugins:\
 You can do this by searching on the VScode plugins tab or using the command shown when clicking the links
 
@@ -10,10 +10,11 @@ You can do this by searching on the VScode plugins tab or using the command show
 2. Kotlin: [link](https://marketplace.visualstudio.com/items?itemName=fwcd.kotlin)
 3. Kotlin Language: [link](https://marketplace.visualstudio.com/items?itemName=mathiasfrohlich.Kotlin)
 
-# Create a project
+# ⚙️ Create a project
 Choose a Github template or create a brand new project
 
-### Swerve Drive template: UNTESTED
+### Swerve Drive template
+Please note that this repo is not yet tested and may have bugs!
 1. Open a new folder and clone the repository: 
 `git clone https://github.com/WindingMotor/SwerveDriveBaseKotlin` 
 2. Open the project folder in VScode and click "I trust the authors" if it pops up
