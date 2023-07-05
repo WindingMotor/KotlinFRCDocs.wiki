@@ -1,1 +1,1 @@
-2️⃣1️⃣0️⃣6️⃣ 🌎 [Website](https://www.team2106.org/)
+**Team 2106** 🌎 [Website](https://www.team2106.org/)
