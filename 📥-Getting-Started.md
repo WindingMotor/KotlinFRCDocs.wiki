@@ -21,7 +21,7 @@ Please note that this repo is not yet tested and may have bugs!
 3. Change the `Constants.kt` variables to fit your swerve drive
 4. Modify the code if using Falcons or other encoder types
 
-### New Project
+### New Command Project
 1. Load VScode and open the editor command line: `Ctrl+Shift+P`
 2. Search for "Create a new project" and press enter
 
